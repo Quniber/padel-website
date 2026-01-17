@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - PaddleSmash | Get Your Set Today</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/jpeg" href="images/logo.jpg">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpg" alt="PaddleSmash Logo">
+                <span>PADDLESMASH</span>
+            </a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#how-to-play">How To Play</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="products.html" class="btn-nav active">Shop Now</a></li>
+                <li><a href="products-ar.html" class="lang-btn">العربية</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <span class="page-tag">Official Store</span>
+            <h1>Shop <span class="highlight">PaddleSmash</span></h1>
+            <p>Everything you need to start playing the next great backyard game</p>
+        </div>
+    </section>
+
+    <!-- Main Product Section -->
+    <section class="main-product">
+        <div class="container">
+            <div class="product-showcase">
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <div class="product-badge">Best Seller</div>
+                        <img src="images/gameplay.png" alt="PaddleSmash Complete Set" id="mainProductImage">
+                    </div>
+                    <div class="thumbnail-row">
+                        <div class="thumbnail active" onclick="changeImage('images/gameplay.png', this)">
+                            <img src="images/gameplay.png" alt="Gameplay">
+                        </div>
+                        <div class="thumbnail" onclick="changeImage('images/paddles.png', this)">
+                            <img src="images/paddles.png" alt="Paddles">
+                        </div>
+                        <div class="thumbnail" onclick="changeImage('images/logo.jpg', this)">
+                            <img src="images/logo.jpg" alt="Logo">
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-rating">
+                        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <span>4.9/5 (2,847 reviews)</span>
+                    </div>
+                    <h2>PaddleSmash Complete Set</h2>
+                    <p class="product-tagline">The ultimate outdoor game for competitive fun</p>
+
+                    <div class="price-box">
+                        <span class="current-price">849 QR</span>
+                        <span class="original-price">1,099 QR</span>
+                        <span class="discount-badge">25% OFF</span>
+                    </div>
+
+                    <div class="product-highlights">
+                        <div class="highlight-item">
+                            <span class="highlight-icon">&#10003;</span>
+                            <span>Free Shipping</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">&#10003;</span>
+                            <span>30-Day Returns</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">&#10003;</span>
+                            <span>1-Year Warranty</span>
+                        </div>
+                    </div>
+
+                    <div class="whats-included">
+                        <h3>What's Included:</h3>
+                        <ul>
+                            <li><span class="check">&#10003;</span> 4 Premium Paddles</li>
+                            <li><span class="check">&#10003;</span> 2 Official Pickleballs</li>
+                            <li><span class="check">&#10003;</span> 1 Hexagonal Net Court</li>
+                            <li><span class="check">&#10003;</span> Carrying Case</li>
+                            <li><span class="check">&#10003;</span> Rule Book & Quick Start Guide</li>
+                        </ul>
+                    </div>
+
+                    <div class="quantity-selector">
+                        <label>Quantity:</label>
+                        <div class="quantity-controls">
+                            <button class="qty-btn minus" onclick="updateQuantity(-1)">-</button>
+                            <input type="number" value="1" min="1" max="10" id="quantity">
+                            <button class="qty-btn plus" onclick="updateQuantity(1)">+</button>
+                        </div>
+                    </div>
+
+                    <div class="product-actions">
+                        <button class="btn btn-primary btn-large add-to-cart" onclick="addToCart()">
+                            <span class="cart-icon">&#128722;</span> Add to Cart
+                        </button>
+                        <button class="btn btn-secondary btn-large buy-now">
+                            Buy Now
+                        </button>
+                    </div>
+
+                    <div class="trust-badges">
+                        <div class="trust-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            <span>Secure Checkout</span>
+                        </div>
+                        <div class="trust-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                            <span>All Cards Accepted</span>
+                        </div>
+                        <div class="trust-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                            <span>Fast Shipping</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accessories Section -->
+    <section class="accessories">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Upgrade Your Game</span>
+                <h2>Accessories & <span class="highlight">Add-Ons</span></h2>
+            </div>
+            <div class="accessories-grid">
+                <div class="accessory-card">
+                    <div class="accessory-image">
+                        <img src="images/paddles.png" alt="Extra Paddles">
+                    </div>
+                    <div class="accessory-info">
+                        <h3>Extra Paddle Set (2)</h3>
+                        <p>Premium replacement paddles for expanding your game</p>
+                        <div class="accessory-price">
+                            <span class="price">179 QR</span>
+                            <button class="btn btn-small" onclick="addAccessory('Extra Paddle Set')">Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="accessory-card">
+                    <div class="accessory-image">
+                        <img src="images/paddles.png" alt="Ball Pack">
+                    </div>
+                    <div class="accessory-info">
+                        <h3>Ball Pack (6)</h3>
+                        <p>Official PaddleSmash pickleballs - indoor/outdoor use</p>
+                        <div class="accessory-price">
+                            <span class="price">89 QR</span>
+                            <button class="btn btn-small" onclick="addAccessory('Ball Pack')">Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="accessory-card">
+                    <div class="accessory-image">
+                        <img src="images/gameplay.png" alt="Replacement Net">
+                    </div>
+                    <div class="accessory-info">
+                        <h3>Replacement Net</h3>
+                        <p>High-quality replacement net for your court</p>
+                        <div class="accessory-price">
+                            <span class="price">129 QR</span>
+                            <button class="btn btn-small" onclick="addAccessory('Replacement Net')">Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="accessory-card">
+                    <div class="accessory-image">
+                        <img src="images/logo.jpg" alt="Premium Carry Bag">
+                    </div>
+                    <div class="accessory-info">
+                        <h3>Premium Carry Bag</h3>
+                        <p>Upgraded carrying case with extra compartments</p>
+                        <div class="accessory-price">
+                            <span class="price">149 QR</span>
+                            <button class="btn btn-small" onclick="addAccessory('Premium Carry Bag')">Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section class="product-features">
+        <div class="container">
+            <div class="features-row">
+                <div class="pf-card">
+                    <div class="pf-icon">&#128666;</div>
+                    <h3>Free Shipping</h3>
+                    <p>On all orders over 350 QR</p>
+                </div>
+                <div class="pf-card">
+                    <div class="pf-icon">&#128260;</div>
+                    <h3>30-Day Returns</h3>
+                    <p>No questions asked</p>
+                </div>
+                <div class="pf-card">
+                    <div class="pf-icon">&#128274;</div>
+                    <h3>Secure Payment</h3>
+                    <p>256-bit SSL encryption</p>
+                </div>
+                <div class="pf-card">
+                    <div class="pf-icon">&#127775;</div>
+                    <h3>Premium Quality</h3>
+                    <p>Built to last</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Details Tabs -->
+    <section class="product-details">
+        <div class="container">
+            <div class="tabs">
+                <button class="tab-btn active" onclick="showTab('description')">Description</button>
+                <button class="tab-btn" onclick="showTab('specs')">Specifications</button>
+                <button class="tab-btn" onclick="showTab('reviews')">Reviews</button>
+                <button class="tab-btn" onclick="showTab('faq')">FAQ</button>
+            </div>
+            <div class="tab-content">
+                <div id="description" class="tab-pane active">
+                    <h3>The Ultimate Backyard Game Experience</h3>
+                    <p>PaddleSmash is the revolutionary outdoor game that's taking the world by storm. This innovative game combines the best elements of Pickleball and Spikeball to create an exciting, fast-paced experience that everyone can enjoy.</p>
+                    <p>Whether you're at a backyard BBQ, beach party, tailgate, or just looking for active fun with friends and family, PaddleSmash delivers. The game is easy to learn but offers depth for competitive players who want to master advanced techniques.</p>
+                    <h4>Perfect For:</h4>
+                    <ul>
+                        <li>Family gatherings and reunions</li>
+                        <li>Beach days and camping trips</li>
+                        <li>Tailgate parties</li>
+                        <li>Team building events</li>
+                        <li>Backyard entertainment</li>
+                    </ul>
+                </div>
+                <div id="specs" class="tab-pane">
+                    <h3>Product Specifications</h3>
+                    <table class="specs-table">
+                        <tr>
+                            <td>Net Dimensions</td>
+                            <td>Hexagonal design, 36" diameter when assembled</td>
+                        </tr>
+                        <tr>
+                            <td>Paddle Length</td>
+                            <td>15.5 inches</td>
+                        </tr>
+                        <tr>
+                            <td>Paddle Weight</td>
+                            <td>7.8 oz each</td>
+                        </tr>
+                        <tr>
+                            <td>Ball Type</td>
+                            <td>Official indoor/outdoor pickleball</td>
+                        </tr>
+                        <tr>
+                            <td>Carry Case Size</td>
+                            <td>24" x 8" x 4"</td>
+                        </tr>
+                        <tr>
+                            <td>Total Weight</td>
+                            <td>8.5 lbs (complete set)</td>
+                        </tr>
+                        <tr>
+                            <td>Recommended Age</td>
+                            <td>14+ years</td>
+                        </tr>
+                        <tr>
+                            <td>Players</td>
+                            <td>2-4 players</td>
+                        </tr>
+                        <tr>
+                            <td>Setup Time</td>
+                            <td>Less than 60 seconds</td>
+                        </tr>
+                    </table>
+                </div>
+                <div id="reviews" class="tab-pane">
+                    <div class="reviews-summary">
+                        <div class="rating-big">
+                            <span class="rating-number">4.9</span>
+                            <div class="stars-big">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            <span class="review-count">Based on 2,847 reviews</span>
+                        </div>
+                        <div class="rating-bars">
+                            <div class="rating-bar">
+                                <span>5 stars</span>
+                                <div class="bar"><div class="fill" style="width: 89%"></div></div>
+                                <span>89%</span>
+                            </div>
+                            <div class="rating-bar">
+                                <span>4 stars</span>
+                                <div class="bar"><div class="fill" style="width: 8%"></div></div>
+                                <span>8%</span>
+                            </div>
+                            <div class="rating-bar">
+                                <span>3 stars</span>
+                                <div class="bar"><div class="fill" style="width: 2%"></div></div>
+                                <span>2%</span>
+                            </div>
+                            <div class="rating-bar">
+                                <span>2 stars</span>
+                                <div class="bar"><div class="fill" style="width: 1%"></div></div>
+                                <span>1%</span>
+                            </div>
+                            <div class="rating-bar">
+                                <span>1 star</span>
+                                <div class="bar"><div class="fill" style="width: 0%"></div></div>
+                                <span>0%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reviews-list">
+                        <div class="review">
+                            <div class="review-header">
+                                <div class="reviewer-avatar">JD</div>
+                                <div class="reviewer-info">
+                                    <h4>John D.</h4>
+                                    <span class="verified">&#10003; Verified Purchase</span>
+                                </div>
+                                <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            </div>
+                            <p>"This game is absolutely incredible! My family can't stop playing. Setup was a breeze and the quality exceeded my expectations. Worth every penny!"</p>
+                        </div>
+                        <div class="review">
+                            <div class="review-header">
+                                <div class="reviewer-avatar">AM</div>
+                                <div class="reviewer-info">
+                                    <h4>Amanda M.</h4>
+                                    <span class="verified">&#10003; Verified Purchase</span>
+                                </div>
+                                <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            </div>
+                            <p>"Perfect addition to our beach trips. Compact, durable, and so much fun! Even our kids got the hang of it quickly."</p>
+                        </div>
+                        <div class="review">
+                            <div class="review-header">
+                                <div class="reviewer-avatar">RT</div>
+                                <div class="reviewer-info">
+                                    <h4>Robert T.</h4>
+                                    <span class="verified">&#10003; Verified Purchase</span>
+                                </div>
+                                <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            </div>
+                            <p>"Bought this for our company picnic and it was the hit of the event. Now I need to get one for home!"</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="faq" class="tab-pane">
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <button class="faq-question" onclick="toggleFaq(this)">
+                                <span>How long does it take to set up?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Setup takes less than 60 seconds! Simply unfold the hexagonal base, insert the support rods into the net, and plug them into the base. No tools required.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question" onclick="toggleFaq(this)">
+                                <span>Can it be played on any surface?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Yes! PaddleSmash can be played on grass, sand, gym floors, concrete, or any relatively flat surface. It's perfect for beaches, backyards, parks, and indoor spaces.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question" onclick="toggleFaq(this)">
+                                <span>What ages is this game suitable for?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>PaddleSmash is recommended for ages 14 and up. However, younger players can participate with adult supervision. The game is easy to learn at any skill level.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question" onclick="toggleFaq(this)">
+                                <span>What is your return policy?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>We offer a 30-day no-questions-asked return policy. If you're not completely satisfied with your purchase, simply return it for a full refund.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question" onclick="toggleFaq(this)">
+                                <span>Is there a warranty?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Yes! Every PaddleSmash set comes with a 1-year manufacturer warranty covering defects in materials and workmanship.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <img src="images/logo.jpg" alt="PaddleSmash Logo">
+                        <span>PADDLESMASH</span>
+                    </a>
+                    <p>The next great backyard game. Bringing people together through active, competitive fun.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#000"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#how-to-play">How To Play</a></li>
+                        <li><a href="products.html">Shop</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe for tips, tricks, and exclusive offers!</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PaddleSmash. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Notification -->
+    <div class="cart-notification" id="cartNotification">
+        <span class="notification-icon">&#10003;</span>
+        <span class="notification-text">Added to cart!</span>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

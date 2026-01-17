@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المتجر - بادل سماش | احصل على طقمك اليوم</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="stylesheet" href="css/rtl.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/jpeg" href="images/logo.jpg">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index-ar.html" class="logo">
+                <img src="images/logo.jpg" alt="بادل سماش">
+                <span>PADDLESMASH</span>
+            </a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index-ar.html">الرئيسية</a></li>
+                <li><a href="index-ar.html#about">عن اللعبة</a></li>
+                <li><a href="index-ar.html#how-to-play">طريقة اللعب</a></li>
+                <li><a href="index-ar.html#features">المميزات</a></li>
+                <li><a href="products-ar.html" class="btn-nav active">تسوق الآن</a></li>
+                <li><a href="products.html" class="lang-btn">English</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <span class="page-tag">المتجر الرسمي</span>
+            <h1>تسوق <span class="highlight">بادل سماش</span></h1>
+            <p>كل ما تحتاجه لبدء لعب أفضل لعبة خارجية</p>
+        </div>
+    </section>
+
+    <!-- Main Product Section -->
+    <section class="main-product">
+        <div class="container">
+            <div class="product-showcase">
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <div class="product-badge">الأكثر مبيعاً</div>
+                        <img src="images/gameplay.png" alt="طقم بادل سماش الكامل" id="mainProductImage">
+                    </div>
+                    <div class="thumbnail-row">
+                        <div class="thumbnail active" onclick="changeImage('images/gameplay.png', this)">
+                            <img src="images/gameplay.png" alt="طريقة اللعب">
+                        </div>
+                        <div class="thumbnail" onclick="changeImage('images/paddles.png', this)">
+                            <img src="images/paddles.png" alt="المضارب">
+                        </div>
+                        <div class="thumbnail" onclick="changeImage('images/logo.jpg', this)">
+                            <img src="images/logo.jpg" alt="الشعار">
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-rating">
+                        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <span>4.9/5 (2,847 تقييم)</span>
+                    </div>
+                    <h2>طقم بادل سماش الكامل</h2>
+                    <p class="product-tagline">اللعبة الخارجية المثالية للمتعة التنافسية</p>
+
+                    <div class="price-box">
+                        <span class="current-price">849 ر.ق</span>
+                        <span class="original-price">1,099 ر.ق</span>
+                        <span class="discount-badge">خصم 25%</span>
+                    </div>
+
+                    <div class="product-highlights">
+                        <div class="highlight-item">
+                            <span class="highlight-icon">&#10003;</span>
+                            <span>شحن مجاني</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">&#10003;</span>
+                            <span>استرجاع خلال 30 يوم</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">&#10003;</span>
+                            <span>ضمان سنة</span>
+                        </div>
+                    </div>
+
+                    <div class="whats-included">
+                        <h3>محتويات الطقم:</h3>
+                        <ul>
+                            <li><span class="check">&#10003;</span> 4 مضارب فاخرة</li>
+                            <li><span class="check">&#10003;</span> 2 كرة رسمية</li>
+                            <li><span class="check">&#10003;</span> 1 شبكة سداسية</li>
+                            <li><span class="check">&#10003;</span> حقيبة حمل</li>
+                            <li><span class="check">&#10003;</span> كتيب القواعد ودليل البدء السريع</li>
+                        </ul>
+                    </div>
+
+                    <div class="quantity-selector">
+                        <label>الكمية:</label>
+                        <div class="quantity-controls">
+                            <button class="qty-btn minus" onclick="updateQuantity(-1)">-</button>
+                            <input type="number" value="1" min="1" max="10" id="quantity">
+                            <button class="qty-btn plus" onclick="updateQuantity(1)">+</button>
+                        </div>
+                    </div>
+
+                    <div class="product-actions">
+                        <button class="btn btn-primary btn-large add-to-cart" onclick="addToCart()">
+                            <span class="cart-icon">&#128722;</span> أضف للسلة
+                        </button>
+                        <button class="btn btn-secondary btn-large buy-now">
+                            اشتر الآن
+                        </button>
+                    </div>
+
+                    <div class="trust-badges">
+                        <div class="trust-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            <span>دفع آمن</span>
+                        </div>
+                        <div class="trust-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                            <span>جميع البطاقات مقبولة</span>
+                        </div>
+                        <div class="trust-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                            <span>شحن سريع</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accessories Section -->
+    <section class="accessories">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">طور لعبتك</span>
+                <h2>الإكسسوارات و<span class="highlight">الإضافات</span></h2>
+            </div>
+            <div class="accessories-grid">
+                <div class="accessory-card">
+                    <div class="accessory-image">
+                        <img src="images/paddles.png" alt="مضارب إضافية">
+                    </div>
+                    <div class="accessory-info">
+                        <h3>طقم مضارب إضافية (2)</h3>
+                        <p>مضارب بديلة فاخرة لتوسيع لعبتك</p>
+                        <div class="accessory-price">
+                            <span class="price">179 ر.ق</span>
+                            <button class="btn btn-small" onclick="addAccessory('طقم مضارب إضافية')">أضف</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="accessory-card">
+                    <div class="accessory-image">
+                        <img src="images/paddles.png" alt="طقم كرات">
+                    </div>
+                    <div class="accessory-info">
+                        <h3>طقم كرات (6)</h3>
+                        <p>كرات بادل سماش الرسمية - للاستخدام الداخلي والخارجي</p>
+                        <div class="accessory-price">
+                            <span class="price">89 ر.ق</span>
+                            <button class="btn btn-small" onclick="addAccessory('طقم كرات')">أضف</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="accessory-card">
+                    <div class="accessory-image">
+                        <img src="images/gameplay.png" alt="شبكة بديلة">
+                    </div>
+                    <div class="accessory-info">
+                        <h3>شبكة بديلة</h3>
+                        <p>شبكة بديلة عالية الجودة للملعب</p>
+                        <div class="accessory-price">
+                            <span class="price">129 ر.ق</span>
+                            <button class="btn btn-small" onclick="addAccessory('شبكة بديلة')">أضف</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="accessory-card">
+                    <div class="accessory-image">
+                        <img src="images/logo.jpg" alt="حقيبة حمل فاخرة">
+                    </div>
+                    <div class="accessory-info">
+                        <h3>حقيبة حمل فاخرة</h3>
+                        <p>حقيبة حمل محسنة مع جيوب إضافية</p>
+                        <div class="accessory-price">
+                            <span class="price">149 ر.ق</span>
+                            <button class="btn btn-small" onclick="addAccessory('حقيبة حمل فاخرة')">أضف</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section class="product-features">
+        <div class="container">
+            <div class="features-row">
+                <div class="pf-card">
+                    <div class="pf-icon">&#128666;</div>
+                    <h3>شحن مجاني</h3>
+                    <p>على جميع الطلبات فوق 350 ر.ق</p>
+                </div>
+                <div class="pf-card">
+                    <div class="pf-icon">&#128260;</div>
+                    <h3>استرجاع 30 يوم</h3>
+                    <p>بدون أي أسئلة</p>
+                </div>
+                <div class="pf-card">
+                    <div class="pf-icon">&#128274;</div>
+                    <h3>دفع آمن</h3>
+                    <p>تشفير SSL 256-بت</p>
+                </div>
+                <div class="pf-card">
+                    <div class="pf-icon">&#127775;</div>
+                    <h3>جودة فاخرة</h3>
+                    <p>مصممة لتدوم</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Details Tabs -->
+    <section class="product-details">
+        <div class="container">
+            <div class="tabs">
+                <button class="tab-btn active" onclick="showTab('description')">الوصف</button>
+                <button class="tab-btn" onclick="showTab('specs')">المواصفات</button>
+                <button class="tab-btn" onclick="showTab('reviews')">التقييمات</button>
+                <button class="tab-btn" onclick="showTab('faq')">الأسئلة الشائعة</button>
+            </div>
+            <div class="tab-content">
+                <div id="description" class="tab-pane active">
+                    <h3>تجربة اللعبة الخارجية المثالية</h3>
+                    <p>بادل سماش هي اللعبة الخارجية الثورية التي تجتاح العالم. هذه اللعبة المبتكرة تجمع بين أفضل عناصر البيكلبول وسبايكبول لتقديم تجربة مثيرة وسريعة يمكن للجميع الاستمتاع بها.</p>
+                    <p>سواء كنت في حفل شواء في الحديقة، أو حفلة على الشاطئ، أو تبحث فقط عن متعة نشطة مع الأصدقاء والعائلة، بادل سماش تقدم لك ذلك. اللعبة سهلة التعلم لكنها تقدم عمقاً للاعبين التنافسيين الذين يريدون إتقان التقنيات المتقدمة.</p>
+                    <h4>مثالية لـ:</h4>
+                    <ul>
+                        <li>التجمعات العائلية</li>
+                        <li>أيام الشاطئ ورحلات التخييم</li>
+                        <li>الحفلات الخارجية</li>
+                        <li>فعاليات بناء الفريق</li>
+                        <li>الترفيه في الحديقة</li>
+                    </ul>
+                </div>
+                <div id="specs" class="tab-pane">
+                    <h3>مواصفات المنتج</h3>
+                    <table class="specs-table">
+                        <tr>
+                            <td>أبعاد الشبكة</td>
+                            <td>تصميم سداسي، قطر 36 بوصة عند التجميع</td>
+                        </tr>
+                        <tr>
+                            <td>طول المضرب</td>
+                            <td>15.5 بوصة</td>
+                        </tr>
+                        <tr>
+                            <td>وزن المضرب</td>
+                            <td>220 جرام لكل مضرب</td>
+                        </tr>
+                        <tr>
+                            <td>نوع الكرة</td>
+                            <td>كرة بيكلبول رسمية للداخل والخارج</td>
+                        </tr>
+                        <tr>
+                            <td>حجم حقيبة الحمل</td>
+                            <td>61 × 20 × 10 سم</td>
+                        </tr>
+                        <tr>
+                            <td>الوزن الإجمالي</td>
+                            <td>3.8 كجم (الطقم الكامل)</td>
+                        </tr>
+                        <tr>
+                            <td>العمر الموصى به</td>
+                            <td>14 سنة فما فوق</td>
+                        </tr>
+                        <tr>
+                            <td>اللاعبون</td>
+                            <td>2-4 لاعبين</td>
+                        </tr>
+                        <tr>
+                            <td>وقت التجهيز</td>
+                            <td>أقل من 60 ثانية</td>
+                        </tr>
+                    </table>
+                </div>
+                <div id="reviews" class="tab-pane">
+                    <div class="reviews-summary">
+                        <div class="rating-big">
+                            <span class="rating-number">4.9</span>
+                            <div class="stars-big">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            <span class="review-count">بناءً على 2,847 تقييم</span>
+                        </div>
+                        <div class="rating-bars">
+                            <div class="rating-bar">
+                                <span>5 نجوم</span>
+                                <div class="bar"><div class="fill" style="width: 89%"></div></div>
+                                <span>89%</span>
+                            </div>
+                            <div class="rating-bar">
+                                <span>4 نجوم</span>
+                                <div class="bar"><div class="fill" style="width: 8%"></div></div>
+                                <span>8%</span>
+                            </div>
+                            <div class="rating-bar">
+                                <span>3 نجوم</span>
+                                <div class="bar"><div class="fill" style="width: 2%"></div></div>
+                                <span>2%</span>
+                            </div>
+                            <div class="rating-bar">
+                                <span>2 نجوم</span>
+                                <div class="bar"><div class="fill" style="width: 1%"></div></div>
+                                <span>1%</span>
+                            </div>
+                            <div class="rating-bar">
+                                <span>1 نجمة</span>
+                                <div class="bar"><div class="fill" style="width: 0%"></div></div>
+                                <span>0%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reviews-list">
+                        <div class="review">
+                            <div class="review-header">
+                                <div class="reviewer-avatar">م أ</div>
+                                <div class="reviewer-info">
+                                    <h4>محمد أحمد</h4>
+                                    <span class="verified">&#10003; مشتري موثق</span>
+                                </div>
+                                <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            </div>
+                            <p>"هذه اللعبة رائعة جداً! عائلتي لا تستطيع التوقف عن اللعب. التجهيز كان سهلاً والجودة تفوق توقعاتي. تستحق كل ريال!"</p>
+                        </div>
+                        <div class="review">
+                            <div class="review-header">
+                                <div class="reviewer-avatar">ن س</div>
+                                <div class="reviewer-info">
+                                    <h4>نورة السعيد</h4>
+                                    <span class="verified">&#10003; مشتري موثق</span>
+                                </div>
+                                <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            </div>
+                            <p>"إضافة مثالية لرحلاتنا للشاطئ. صغيرة ومتينة وممتعة جداً! حتى الأطفال تعلموها بسرعة."</p>
+                        </div>
+                        <div class="review">
+                            <div class="review-header">
+                                <div class="reviewer-avatar">خ ع</div>
+                                <div class="reviewer-info">
+                                    <h4>خالد العتيبي</h4>
+                                    <span class="verified">&#10003; مشتري موثق</span>
+                                </div>
+                                <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            </div>
+                            <p>"اشتريتها لحفل الشركة وكانت نجمة الحدث. الآن أحتاج واحدة للبيت!"</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="faq" class="tab-pane">
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <button class="faq-question" onclick="toggleFaq(this)">
+                                <span>كم يستغرق التجهيز؟</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>التجهيز يستغرق أقل من 60 ثانية! ببساطة افتح القاعدة السداسية، أدخل قضبان الدعم في الشبكة، وثبتها في القاعدة. لا تحتاج لأي أدوات.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question" onclick="toggleFaq(this)">
+                                <span>هل يمكن اللعب على أي سطح؟</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>نعم! يمكن لعب بادل سماش على العشب، الرمل، أرضيات الصالات، الخرسانة، أو أي سطح مستوٍ نسبياً. مثالية للشواطئ والحدائق والمنتزهات والأماكن المغلقة.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question" onclick="toggleFaq(this)">
+                                <span>ما الأعمار المناسبة لهذه اللعبة؟</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>بادل سماش موصى بها للأعمار من 14 سنة فما فوق. ومع ذلك، يمكن للاعبين الأصغر سناً المشاركة تحت إشراف الكبار. اللعبة سهلة التعلم لجميع مستويات المهارة.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question" onclick="toggleFaq(this)">
+                                <span>ما هي سياسة الاسترجاع؟</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>نقدم سياسة استرجاع لمدة 30 يوماً بدون أي أسئلة. إذا لم تكن راضياً تماماً عن مشترياتك، يمكنك إرجاعها للحصول على استرداد كامل.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question" onclick="toggleFaq(this)">
+                                <span>هل يوجد ضمان؟</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>نعم! كل طقم بادل سماش يأتي مع ضمان لمدة سنة يغطي عيوب المواد والصناعة.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index-ar.html" class="footer-logo">
+                        <img src="images/logo.jpg" alt="بادل سماش">
+                        <span>PADDLESMASH</span>
+                    </a>
+                    <p>اللعبة الخارجية الجديدة الأكثر متعة. نجمع الناس من خلال المرح النشط والتنافسي.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="فيسبوك">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="انستغرام">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" aria-label="تويتر">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="يوتيوب">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#000"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index-ar.html">الرئيسية</a></li>
+                        <li><a href="index-ar.html#about">عن اللعبة</a></li>
+                        <li><a href="index-ar.html#how-to-play">طريقة اللعب</a></li>
+                        <li><a href="products-ar.html">المتجر</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>الدعم</h4>
+                    <ul>
+                        <li><a href="#">الأسئلة الشائعة</a></li>
+                        <li><a href="#">الشحن</a></li>
+                        <li><a href="#">الاسترجاع</a></li>
+                        <li><a href="#">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>ابق على اطلاع</h4>
+                    <p>اشترك للحصول على نصائح وحيل وعروض حصرية!</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="أدخل بريدك الإلكتروني">
+                        <button type="submit" class="btn btn-primary">اشترك</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 بادل سماش. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Notification -->
+    <div class="cart-notification" id="cartNotification">
+        <span class="notification-icon">&#10003;</span>
+        <span class="notification-text">تمت الإضافة للسلة!</span>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

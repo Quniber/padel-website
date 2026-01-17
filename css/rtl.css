@@ -1,0 +1,341 @@
+/* ================================
+   PaddleSmash - RTL Styles (Arabic)
+   ================================ */
+
+/* Arabic Font */
+body {
+    font-family: 'Tajawal', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Tajawal', 'Bebas Neue', 'Inter', sans-serif;
+    letter-spacing: 0;
+}
+
+/* RTL Adjustments */
+
+/* Navigation */
+.nav-container {
+    flex-direction: row;
+}
+
+.nav-menu {
+    flex-direction: row;
+}
+
+.logo {
+    flex-direction: row;
+}
+
+.nav-menu a::after {
+    left: auto;
+    right: 0;
+}
+
+/* Hero Section */
+.hero-content {
+    direction: rtl;
+}
+
+.hero-cta {
+    flex-direction: row-reverse;
+}
+
+.hero-stats {
+    flex-direction: row-reverse;
+}
+
+.play-icon {
+    transform: rotate(180deg);
+}
+
+/* About Section */
+.about-content {
+    direction: rtl;
+}
+
+.about-badge {
+    right: auto;
+    left: -20px;
+}
+
+.feature-item {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+/* Steps */
+.step-number {
+    left: auto;
+    right: 20px;
+}
+
+/* Rules Callout */
+.rules-callout {
+    flex-direction: row-reverse;
+    border-left: none;
+    border-right: 4px solid var(--primary);
+    text-align: right;
+}
+
+/* Footer */
+.footer-grid {
+    direction: rtl;
+}
+
+.footer-logo {
+    flex-direction: row-reverse;
+}
+
+.social-links {
+    flex-direction: row-reverse;
+}
+
+.footer-links ul {
+    text-align: right;
+}
+
+.newsletter-form {
+    flex-direction: row-reverse;
+}
+
+/* Product Page Specific */
+.product-showcase {
+    direction: rtl;
+}
+
+.product-badge {
+    left: auto;
+    right: 20px;
+}
+
+.thumbnail-row {
+    flex-direction: row-reverse;
+}
+
+.product-highlights {
+    flex-direction: row-reverse;
+}
+
+.whats-included ul {
+    text-align: right;
+}
+
+.whats-included li {
+    flex-direction: row-reverse;
+}
+
+.quantity-selector {
+    flex-direction: row-reverse;
+}
+
+.product-actions {
+    flex-direction: row-reverse;
+}
+
+.trust-badges {
+    flex-direction: row-reverse;
+}
+
+.trust-item {
+    flex-direction: row-reverse;
+}
+
+/* Accessories */
+.accessories-grid {
+    direction: rtl;
+}
+
+.accessory-info {
+    text-align: right;
+}
+
+.accessory-price {
+    flex-direction: row-reverse;
+}
+
+/* Features Row */
+.features-row {
+    direction: rtl;
+}
+
+/* Tabs */
+.tabs {
+    flex-direction: row-reverse;
+}
+
+.tab-content {
+    text-align: right;
+}
+
+.tab-pane ul {
+    margin-left: 0;
+    margin-right: 20px;
+}
+
+.tab-pane ul li {
+    padding-left: 0;
+    padding-right: 25px;
+}
+
+.tab-pane ul li::before {
+    left: auto;
+    right: 0;
+    content: '<';
+}
+
+/* Specs Table */
+.specs-table {
+    direction: rtl;
+}
+
+.specs-table td:first-child {
+    text-align: right;
+}
+
+.specs-table td:last-child {
+    text-align: left;
+}
+
+/* Reviews */
+.reviews-summary {
+    direction: rtl;
+}
+
+.rating-bars {
+    direction: rtl;
+}
+
+.rating-bar {
+    flex-direction: row-reverse;
+}
+
+.rating-bar span:first-child {
+    text-align: right;
+}
+
+.rating-bar span:last-child {
+    text-align: left;
+}
+
+.reviews-list {
+    direction: rtl;
+}
+
+.review {
+    text-align: right;
+}
+
+.review-header {
+    flex-direction: row-reverse;
+}
+
+.review-stars {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+/* FAQ */
+.faq-list {
+    direction: rtl;
+}
+
+.faq-question {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+.faq-answer {
+    text-align: right;
+}
+
+/* Cart Notification */
+.cart-notification {
+    right: auto;
+    left: 20px;
+    flex-direction: row-reverse;
+    transform: translateX(-150%);
+}
+
+.cart-notification.show {
+    transform: translateX(0);
+}
+
+/* Testimonials */
+.testimonials-slider {
+    direction: rtl;
+}
+
+.testimonial-card {
+    text-align: right;
+}
+
+.testimonial-author {
+    flex-direction: row-reverse;
+}
+
+/* Price Box */
+.price-box {
+    flex-direction: row-reverse;
+}
+
+/* Scroll Indicator */
+.scroll-indicator {
+    direction: rtl;
+}
+
+/* Features Grid */
+.features-grid {
+    direction: rtl;
+}
+
+.feature-card {
+    text-align: right;
+}
+
+/* Steps Container */
+.steps-container {
+    direction: rtl;
+}
+
+.step-card {
+    text-align: right;
+}
+
+/* Mobile Responsive RTL */
+@media (max-width: 768px) {
+    .nav-menu {
+        text-align: right;
+    }
+
+    .hero-cta {
+        flex-direction: column;
+    }
+
+    .product-actions {
+        flex-direction: column;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .rules-callout {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-stats {
+        flex-direction: column;
+    }
+
+    .product-highlights {
+        flex-direction: column;
+    }
+
+    .trust-badges {
+        flex-direction: column;
+    }
+}
